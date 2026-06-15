@@ -1,0 +1,4 @@
+Stock: MSFT
+Price per Share: $300
+Quantity: 3
+Total Investment Value: $900
